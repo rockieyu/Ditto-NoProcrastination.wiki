@@ -1,6 +1,5 @@
-
-1. Stage1-literature & Brief interview
+## Literature studies
 > Goal:
-
-2. Deep interview 
+## Brief interview
+## Deep interview 
 > Goal:
