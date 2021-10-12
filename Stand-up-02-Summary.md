@@ -1,3 +1,8 @@
+> ## We've covered...
+1. User test feedback of the three mechanisms。
+2. The reason for the existence of the mechanism in the Medium Fidelity Prototype.
+3. Demonstrate the operation flow of the Medium Fidelity Prototype.
+
 > ## Feedback
 1. All functions should be designed based on preliminary research and user feedback.
 2. Too many functions complicate the use of this app. The functions should be reduced appropriately to be more suitable for procrastination groups.
