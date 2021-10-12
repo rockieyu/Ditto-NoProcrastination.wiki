@@ -30,6 +30,8 @@ In the preliminary design, we will design according to these four principles, an
 ## Existing Systems
 
 1. Online Group
+
+![Online Group](https://user-images.githubusercontent.com/90898986/136984666-19995410-86de-44d7-bb3e-ede1b6ca7892.jpg)
 * Users can find learning partners to form a team for supervision and encouragement through this application.
 
 2. Co-study
