@@ -54,6 +54,10 @@ In the preliminary design, we will design according to these four principles, an
 
 ## User Group
 
+The main target audiences are college students and graduate students who have just left the "supervisor" and need to be motivated and active to complete tasks which they always face challenges in. They all have time-bound work and study assignments may leads them to escape and get frustrated which ultimately result in procrastination. 
+
+From the subjective point of view, our intended audiences give priority to whether they can overcome the problem of procrastination, and from the objective point of view, they have the goal of completing work and study tasks efficiently and with quality. In addition, users may have similar learning areas and goals, such as IELTS, programming, medical, etc. They may able to operate a computer or mobile device and have experience completing group and individual tasks, also understand the work-flow from receiving tasks, making plans, and meeting deadlines. 
+
 ## References
 
 1. Gery Beswick, Esther D. Rothblum, and Leon Mann. 1988. Psychological antecedents of student procrastination. Australian Psychologist, 23(2), 207-217. DOI: 
