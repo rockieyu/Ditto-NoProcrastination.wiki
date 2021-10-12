@@ -18,4 +18,4 @@
 * [High Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/High-Fidelity-Prototype)
 
 ## Final
-[Prototype demonstrations & Presentation](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Prototype-Demonstrations-&-Presentation)
+* [Prototype demonstrations & Presentation](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Prototype-Demonstrations-&-Presentation)
