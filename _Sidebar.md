@@ -16,3 +16,6 @@
 ## Sprint3
 * [Medium Testing (Heuristic)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Testing-(Heuristic))
 * [High Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/High-Fidelity-Prototype)
+
+## Final
+[Prototype demonstrations & Presentation](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Prototype-Demonstrations-&-Presentation)
