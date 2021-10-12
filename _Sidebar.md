@@ -1,4 +1,3 @@
-
 [Home](https://github.com/rockieyu/Ditto-NoProcrastination/wiki)
 
 ***
