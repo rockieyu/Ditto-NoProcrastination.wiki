@@ -1,8 +1,8 @@
-## Welcome to the Ditto-NoProcrastination wiki!
+> ## Welcome to the Ditto-NoProcrastination wiki!
 
 Please go to the sidebar for more complete documentation of our work.
 
-## Team Ditto
+> ## Team Ditto
 Xinyu Tan
 
 Yiyun Yu
@@ -15,15 +15,15 @@ Defeng Kong
 
 Jingxin Liu
 
-## Conference poster
+> ## Conference poster
 
-## Brochure
+> ## Brochure
 
-## Prototype Link: Please See Our Prototype From 
+> ## Prototype Link: Please See Our Prototype From 
 
-## Interfaces
+> ## Interfaces
 
-## Design Process
+> ## Design Process
 Stage1
 * [Paper Research & User Group](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Paper-Research-&-User-Group)
 * [Interviews](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Interviews)
