@@ -14,3 +14,4 @@
 * [Stand-up 02 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-02-Summary)
 
 ## Sprint3
+[Medium Testing (Heuristic)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Testing-(Heuristic))
