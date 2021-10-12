@@ -41,6 +41,8 @@ In the preliminary design, we will design according to these four principles, an
 * The system include daily plan and study data, providing a sense of achievement. The system would automatically keep records of the study time, which enables users to realize their efforts (Self-monitoring Feature). 
 
 3. DALIAN
+
+![DALIAN](https://user-images.githubusercontent.com/90898986/136985444-69a65d09-8e38-4bd1-bed0-2fb9366b9a86.jpg)
 * Users can bet whether they or others can complete the task on time. The risk of losing their own money is undoubtedly a great motivation.
 
 4. TUITION
