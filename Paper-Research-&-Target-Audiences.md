@@ -52,7 +52,7 @@ In the preliminary design, we will design according to these four principles, an
 ![Tuition2](https://user-images.githubusercontent.com/90898986/136986211-0372fc44-c300-4d6e-a2b9-7abb25fdab7a.jpg)
 * Users can set up their projects and share their progress and updates with the community. They can also compare and compete with other users to see who is working on their side projects.
 
-## User Group
+## Target Audiences
 
 ![Persona](https://user-images.githubusercontent.com/90898986/136988023-2ad5d220-294b-42d3-9f26-5aa141ec1e2c.jpg)
 
