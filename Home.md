@@ -22,18 +22,18 @@ Jingxin Liu
 ## Prototype Link
 
 ## Design Process
-Sprint1
+Stage1
 * [Paper Research & User Group](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Paper-Research-&-User-Group)
 * [Interviews](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Interviews)
 * [Three Possible Mechanisms](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Three-Possible-Mechanisms)
 * [Stand-up 01 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-01-Summary)
 
-Sprint2
+Stage2
 * [Mechanism Testing (Co-design)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Mechanism-Testing-(Co-design))
 * [Medium Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype)
 * [Stand-up 02 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-02-Summary)
 
-Sprint3
+Stage3
 * [Medium Testing (Heuristic)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Testing-(Heuristic))
 * [High Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/High-Fidelity-Prototype)
 
