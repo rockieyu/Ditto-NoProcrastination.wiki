@@ -19,7 +19,9 @@ Jingxin Liu
 
 ## Brochure
 
-## Prototype Link
+## Prototype Link: Please See Our Prototype From 
+
+## Interfaces
 
 ## Design Process
 Stage1
