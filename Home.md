@@ -4,7 +4,7 @@ Please go to the sidebar for more complete documentation of our work and smooth 
 
 ## Team Ditto
 Xinyu Tan
-***
+
 Yiyun Yu
 Ge Tang
 Si Shen
