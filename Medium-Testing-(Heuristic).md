@@ -1,6 +1,7 @@
 > ## Testing Protocol
 
 Participants:
+
 We invited twelve human-computer interaction experts to finish the test of our mid-fidelity prototype.
 
 Process of Test:
