@@ -1,4 +1,4 @@
-## Literature studies
+## Literature Review
 > Goal:
 ## Brief interview
 ## Deep interview 
