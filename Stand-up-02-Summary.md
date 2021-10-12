@@ -1,2 +1,9 @@
-## Feedback
-## Summary
+> ## Feedback
+1. All functions should be designed based on preliminary research and user feedback.
+2. Too many functions complicate the use of this app. The functions should be reduced appropriately to be more suitable for procrastination groups.
+3. The process of entering information is a bit complicated and not suitable for real "lazy people."
+
+> ## Summary
+1. Regarding the overall design of our app, if it looks like a template, we can only prove that all our designs are based on the data we collected (in the documentation).
+2. For our app has too many functions, we will conduct user tests on Medium Fidelity Prototype afterwards and making trade-offs based on the feedback.
+3. 
