@@ -35,6 +35,9 @@ In the preliminary design, we will design according to these four principles, an
 * Users can find learning partners to form a team for supervision and encouragement through this application.
 
 2. Co-study
+
+![Co_study 1](https://user-images.githubusercontent.com/90898986/136985187-8557ae1e-d598-426f-b93c-82b167e6bbc8.jpg) ![Co_study 2](https://user-images.githubusercontent.com/90898986/136985198-d622be03-245b-41aa-8096-7f4faf578c35.jpg)
+
 * The system include daily plan and study data, providing a sense of achievement. The system would automatically keep records of the study time, which enables users to realize their efforts (Self-monitoring Feature). 
 
 3. DALIAN
