@@ -27,7 +27,7 @@ Then we start to think how to make people have this kind of motivation? From pre
 
 In the preliminary design, we will design according to these four principles, and follow-up we will gradually improve based on the results of the interviews and feedback from user testing.
 
-## Existing Systems
+> ## Existing Systems
 
 1. Online Group
 
@@ -52,7 +52,7 @@ In the preliminary design, we will design according to these four principles, an
 ![Tuition2](https://user-images.githubusercontent.com/90898986/136986211-0372fc44-c300-4d6e-a2b9-7abb25fdab7a.jpg)
 * Users can set up their projects and share their progress and updates with the community. They can also compare and compete with other users to see who is working on their side projects.
 
-## Target Audiences
+> ## Target Audiences
 
 ![Persona](https://user-images.githubusercontent.com/90898986/136988023-2ad5d220-294b-42d3-9f26-5aa141ec1e2c.jpg)
 
@@ -60,7 +60,7 @@ The main target audiences are college students and graduate students who have ju
 
 From the subjective point of view, our intended audiences give priority to whether they can overcome the problem of procrastination, and from the objective point of view, they have the goal of completing work and study tasks efficiently and with quality. In addition, users may have similar learning areas and goals, such as IELTS, programming, medical, etc. They may able to operate a computer or mobile device and have experience completing group and individual tasks, also understand the work-flow from receiving tasks, making plans, and meeting deadlines. 
 
-## References
+> ## References
 
 1. Gery Beswick, Esther D. Rothblum, and Leon Mann. 1988. Psychological antecedents of student procrastination. Australian Psychologist, 23(2), 207-217. DOI: 
 https://doi-org.ezproxy.library.uq.edu.au/10.1080/00050068808255605
