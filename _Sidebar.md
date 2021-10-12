@@ -10,5 +10,6 @@
 
 ## Sprint2
 [Mechanism Testing (Co-design)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Mechanism-Testing-(Co-design))
+[Medium Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype)
 
 ## Sprint3
