@@ -3,5 +3,6 @@
 ***
 
 ## Sprint1
-[Paper Research & User Group](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Paper-Research-&-User-Group)
-[Stand-up 01 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-01-Summary)
+* [Paper Research & User Group](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Paper-Research-&-User-Group)
+* [Interviews](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Interviews)
+* [Stand-up 01 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-01-Summary)
