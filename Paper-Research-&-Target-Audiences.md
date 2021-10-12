@@ -27,7 +27,6 @@ Then we start to think how to make people have this kind of motivation? From pre
 
 In the preliminary design, we will design according to these four principles, and follow-up we will gradually improve based on the results of the interviews and feedback from user testing.
 
-
 > ## Existing Systems
 
 1. Online Group
