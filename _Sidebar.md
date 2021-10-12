@@ -9,7 +9,7 @@
 * [Stand-up 01 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-01-Summary)
 
 ## Stage2
-* [Mechanism Testing (Co-design)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Mechanism-Testing-(Co-design))
+* [Mechanisms Testing (Co-design)](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Mechanism-Testing-(Co-design))
 * [Medium Fidelity Prototype](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype)
 * [Stand-up 02 Summary](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Stand-up-02-Summary)
 
