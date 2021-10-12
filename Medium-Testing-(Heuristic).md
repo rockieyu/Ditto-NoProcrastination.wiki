@@ -5,11 +5,11 @@ Participants:
 We invited twelve human-computer interaction experts to finish the test of our mid-fidelity prototype.
 
 Process of Test:
-1) First stage:
+1. First stage:
 Testers could participate in freely using our prototype. The purpose of this stage is to
 let evaluators to now about every element in our application.
 
-2) Second stage:
+2. Second stage:
 In this stage, we will give testers an Evaluation Sheet, they need to think about each
 step in detail when conducting the test, and think about whether our app offends any
 of the points in 10 Jakob's Heuristic Evaluation, and if so, write down the specific
