@@ -1,4 +1,4 @@
-[Home](https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Home---1)
+[Home](https://github.com/rockieyu/Ditto-NoProcrastination/wiki)
 
 ***
 
