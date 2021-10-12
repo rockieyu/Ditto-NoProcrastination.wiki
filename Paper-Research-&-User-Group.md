@@ -30,7 +30,16 @@ In the preliminary design, we will design according to these four principles, an
 ## Existing Systems
 
 1. Online Group
+* Users can find learning partners to form a team for supervision and encouragement through this application.
 
+2. Co-study
+* The system include daily plan and study data, providing a sense of achievement. The system would automatically keep records of the study time, which enables users to realize their efforts (Self-monitoring Feature). 
+
+3. DALIAN
+* Users can bet whether they or others can complete the task on time. The risk of losing their own money is undoubtedly a great motivation.
+
+4. TUITION
+* Users can set up their projects and share their progress and updates with the community. They can also compare and compete with other users to see who is working on their side projects.
 
 ## User Group
 
