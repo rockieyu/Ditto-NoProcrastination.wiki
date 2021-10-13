@@ -31,7 +31,7 @@ In the preliminary design, we will design according to these four principles, an
 
 1. Online Group
 
-![Online Group](https://user-images.githubusercontent.com/90898986/136984666-19995410-86de-44d7-bb3e-ede1b6ca7892.jpg)
+<img src="https://user-images.githubusercontent.com/90898986/136984666-19995410-86de-44d7-bb3e-ede1b6ca7892.jpg" width="200">
 * Users can find learning partners to form a team for supervision and encouragement through this application.
 
 2. Co-study
@@ -47,14 +47,14 @@ In the preliminary design, we will design according to these four principles, an
 
 4. TUITION
 
-![Tuition1](https://user-images.githubusercontent.com/90898986/136986169-7035e651-8645-494a-a6e5-8da36801e18b.jpg)
-![Tuition](https://user-images.githubusercontent.com/90898986/136986194-b1caa305-0149-4177-8670-670bf6a790cd.jpg)
-![Tuition2](https://user-images.githubusercontent.com/90898986/136986211-0372fc44-c300-4d6e-a2b9-7abb25fdab7a.jpg)
+<img src="https://user-images.githubusercontent.com/90898986/136986169-7035e651-8645-494a-a6e5-8da36801e18b.jpg" width="600">
+<img src="https://user-images.githubusercontent.com/90898986/136986194-b1caa305-0149-4177-8670-670bf6a790cd.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/90898986/136986211-0372fc44-c300-4d6e-a2b9-7abb25fdab7a.jpg" width="300">
 * Users can set up their projects and share their progress and updates with the community. They can also compare and compete with other users to see who is working on their side projects.
 
 > ## Target Audiences
 
-![Persona](https://user-images.githubusercontent.com/90898986/136988023-2ad5d220-294b-42d3-9f26-5aa141ec1e2c.jpg)
+<img src="https://user-images.githubusercontent.com/90898986/136988023-2ad5d220-294b-42d3-9f26-5aa141ec1e2c.jpg" width="200">
 
 The main target audiences are college students and graduate students who have just left the "supervisor" and need to be motivated and active to complete tasks which they always face challenges in. They all have time-bound work and study assignments may leads them to escape and get frustrated which ultimately result in procrastination. 
 
