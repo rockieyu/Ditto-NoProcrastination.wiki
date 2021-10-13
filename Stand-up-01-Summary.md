@@ -15,3 +15,13 @@
 * What would be your evaluation methods，how are you going to analyze？
 
 > ## Summary
+* Target users: Students who procrastinate with study loads. There might also be Straight-A students who are procrastinating
+    - Motivation for Knowledge sharing platform: keep a blog as a reference for portfolio. 
+    - Motivation for peer pressure: deadline is approaching; others' progression as a reminder.
+    - Motivation for union: collective honor; a sense of achievement.
+    - Need to balance experience with privacy/user control(whether they want to display personal information) 
+* About Evaluation
+    - Focus on communication and inspiration. Therefore, might choose a Co-design activity.
+    - Critically thinking is necessary. Both positive and negative opinions would be considered and try to understand users' expectations behind that.
+    - Will not simply choose a single mechanism as our final concept, might be a combination of several effective features.
+
