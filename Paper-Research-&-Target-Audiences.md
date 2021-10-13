@@ -49,8 +49,8 @@ In the preliminary design, we will design according to these four principles, an
 4. TUITION
 
 <img src="https://user-images.githubusercontent.com/90898986/136986169-7035e651-8645-494a-a6e5-8da36801e18b.jpg" width="600">
-<img src="https://user-images.githubusercontent.com/90898986/136986194-b1caa305-0149-4177-8670-670bf6a790cd.jpg" width="300">
 <img src="https://user-images.githubusercontent.com/90898986/136986211-0372fc44-c300-4d6e-a2b9-7abb25fdab7a.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/90898986/136986194-b1caa305-0149-4177-8670-670bf6a790cd.jpg" width="300">
 * Users can set up their projects and share their progress and updates with the community. They can also compare and compete with other users to see who is working on their side projects.
 
 > ## Target Audiences
