@@ -17,7 +17,7 @@ issues in the corresponding points.
 
 [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-> ## Feedback
+> ## Summary of Feedback
 1. Visibility of system status
 2. Match between system and the real world
 3. User control and freedom
