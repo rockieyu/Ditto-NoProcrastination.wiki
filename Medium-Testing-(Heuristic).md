@@ -36,6 +36,8 @@ issues in the corresponding points.
 
 5. Error prevention
 * I need a “send button” in the study together page to send the choosen place.
+<img width="300" alt="截屏2021-10-14 下午4 24 20" src="https://user-images.githubusercontent.com/90898986/137279757-620eb402-29f8-41c7-9ec3-712059f4d233.png">
+* Need double confirm here.
 
 6. Recognition rather than recall
 7. Flexibility and efficiency of use
