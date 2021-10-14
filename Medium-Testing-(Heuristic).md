@@ -44,11 +44,26 @@ issues in the corresponding points.
 6. Recognition rather than recall
 * The visualization icons can be a little more, so that everyone can see the completion of the project more intuitively, and visualization can also be done in the calendar.
 * Little bit confuse in the first glance.
+<img width="142" alt="截屏2021-10-14 下午4 28 21" src="https://user-images.githubusercontent.com/90898986/137280507-9fe04f98-0165-4590-a6c1-5c957a8f729e.png">
 
 7. Flexibility and efficiency of use
+* It will be better to show the location on my status.
 8. Aesthetic and minimalist design
+* Can add some functional illustrations.
+* The calendar interface is a bit monotonous.
+* The deadline branket should be more distinguished from others.
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/90898986/137280941-80b44601-b7c3-4abe-bc41-1e4ea8c39109.png">
+
 9. Help users recognize, diagnose, and recover from errors
+* Minize the location info into the chat bar.
+<img width="500" alt="截屏2021-10-14 下午4 34 20" src="https://user-images.githubusercontent.com/90898986/137281451-11ff41da-c13a-4ca5-8f27-3c622986a328.png">
+
 10. Help and documentation
+* Status bar is confusing at first.
+<img width="300" alt="image的副本" src="https://user-images.githubusercontent.com/90898986/137281735-ae654856-1580-4f2c-b5b6-4a1fdb8765cd.png">
 
 
 > ## Summary
+1. Most users did not mention any suggestions about desktop widget. We also think that the function of the widget overlaps with the function of the calendar, so we decided to remove the desktop widget.
+2. We will add a section on the calendar page that allows users to add or delete deadlines at will.
+3. We will optimize for consistency and aesthetics.
