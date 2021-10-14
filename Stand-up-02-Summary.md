@@ -11,4 +11,4 @@
 > ## Summary
 1. Regarding the overall design of our app, if it looks like a template, we can only prove that all our designs are based on the data we collected (in the documentation).
 2. For our app has too many functions, we will conduct user tests on Medium Fidelity Prototype afterwards and making trade-offs based on the feedback.
-3. In the future, we will consider canceling the function of initial input of personal information, and allow users to add their own deadlines more freely on the calendar page.
+3. In the future, we will consider canceling the function of initial input of personal information.
