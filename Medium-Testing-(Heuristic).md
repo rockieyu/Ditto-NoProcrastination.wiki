@@ -19,9 +19,17 @@ issues in the corresponding points.
 
 > ## Summary of Feedback
 1. Visibility of system status
+* Is there an online or offline feature? Otherwise, how can I determine which friend I should study with?
 2. Match between system and the real world
+* The internal elements are in line with user habits.
 3. User control and freedom
+* I want to display my status in a personal way.
+* What to do if the first imported course is wrong or the course is changed midway?
+* After clicking the position, click the "fork" will return to the calendar directly, not chat interface.
+* It will be better to add a function to log out of the account
 4. Consistency and standards
+* Friends and nearby people have no circles on their heads. What do they mean? They are both not learning? Or nearby people are not friends, so they don’t show up the circles?
+
 5. Error prevention
 6. Recognition rather than recall
 7. Flexibility and efficiency of use
