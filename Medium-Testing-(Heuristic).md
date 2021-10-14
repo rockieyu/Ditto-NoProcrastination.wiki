@@ -30,6 +30,7 @@ issues in the corresponding points.
 4. Consistency and standards
 * Friends and nearby people have no circles on their heads. What do they mean? They are both not learning? Or nearby people are not friends, so they don’t show up the circles?
 <img width="241" alt="截屏2021-10-11 下午8 17 40" src="https://user-images.githubusercontent.com/90898986/137278619-1654a5de-a8c5-4f11-b83b-bd0fe695d962.png">
+
 5. Error prevention
 6. Recognition rather than recall
 7. Flexibility and efficiency of use
