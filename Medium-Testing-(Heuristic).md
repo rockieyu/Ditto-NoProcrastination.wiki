@@ -35,6 +35,8 @@ issues in the corresponding points.
 <img width="300" alt="截屏2021-10-11 下午8 26 18" src="https://user-images.githubusercontent.com/90898986/137278978-9f633a8d-54b0-4283-9ae3-1466140384c8.png">
 
 5. Error prevention
+* I need a “send button” in the study together page to send the choosen place.
+
 6. Recognition rather than recall
 7. Flexibility and efficiency of use
 8. Aesthetic and minimalist design
