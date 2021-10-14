@@ -37,9 +37,14 @@ issues in the corresponding points.
 5. Error prevention
 * I need a “send button” in the study together page to send the choosen place.
 <img width="300" alt="截屏2021-10-14 下午4 24 20" src="https://user-images.githubusercontent.com/90898986/137279757-620eb402-29f8-41c7-9ec3-712059f4d233.png">
+
 * Need double confirm here.
+<img width="424" alt="截屏2021-10-14 下午4 26 24" src="https://user-images.githubusercontent.com/90898986/137280156-98a739a7-3e05-4f3c-acda-0f6e75c6710d.png">
 
 6. Recognition rather than recall
+* The visualization icons can be a little more, so that everyone can see the completion of the project more intuitively, and visualization can also be done in the calendar.
+* Little bit confuse in the first glance.
+
 7. Flexibility and efficiency of use
 8. Aesthetic and minimalist design
 9. Help users recognize, diagnose, and recover from errors
