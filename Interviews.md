@@ -3,6 +3,9 @@ After determining the topic of the project, our team conducted interviews with 3
 
 > ## Deep interview 
 According to the content described above, our team conducted a series of interview activities and analyzed the interview results. Based on our analysis, our team identified three possible directions that might help alleviate procrastination. First, interviewees mentioned that part of the reason they procrastinate is 1. Lack of clear goals. 2. Do not know how to start a task. 3. The task is boring and difficult, and 4. Do not have a definite structure for how to complete it. In response, our team identified the first direction: Alleviating procrastination involves helping procrastinators figure out how to start tasks.
+
 Secondly, through analysis, our team concluded the second direction: Procrastination can be alleviated by providing a sense of urgency and a learning atmosphere for procrastinators. The reason for this direction was that interviewees who suffered from procrastination mentioned that their procrastination could be alleviated when: 1. There are supervisors. 2. The others have already finished their tasks. 3. The deadline is approaching.
+
 Finally, through interviews, some of the procrastinators suggested that when finishing teamwork, their procrastination could be alleviated to some extent due to their sense of responsibility to team members as well as the supervision and urging from other team members. At the same time, some interviewees suggested that rewards or satisfaction after completing a task could help relieve procrastination. Therefore, the third direction determined by our group is: In the team, stimulating the responsibility and sense of achievement of procrastinators can help alleviate procrastination.
+
 Next, through the analysis of the interview content, our team made three prototypes of different mechanisms to further study the causes and solutions of procrastination.
