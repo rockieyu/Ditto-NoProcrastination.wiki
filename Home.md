@@ -19,6 +19,9 @@ Jingxin Liu
 
 > ## Brochure
 
+![image](https://user-images.githubusercontent.com/90897059/137600835-483ab433-8615-4842-8d88-e310d6760551.png)
+![image](https://user-images.githubusercontent.com/90897059/137600858-b6901ae7-586e-46c1-837d-0c3acd8f1b32.png)
+
 > ## Prototype Link: Please See Our Prototype From 
 
 > ## Interfaces
