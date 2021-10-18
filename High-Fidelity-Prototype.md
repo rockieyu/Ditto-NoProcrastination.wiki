@@ -1,1 +1,1 @@
-![](https://sm.ms/image/F5T47xnDQjScvI8][img]https://i.loli.net/2021/10/19/F5T47xnDQjScvI8.png)
+![](https://i.loli.net/2021/10/19/F5T47xnDQjScvI8.png)
