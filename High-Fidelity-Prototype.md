@@ -25,3 +25,6 @@
 ![](https://i.loli.net/2021/10/19/dmDsfNVr9AnBZbM.png)
 ### 在右下角，有一个地图，显示最近的学习地点
 ![](https://i.loli.net/2021/10/19/cSraRUlDOx4epVq.png)
+![](https://i.loli.net/2021/10/19/5CyGK63wU1HaV9o.png)
+![](https://i.loli.net/2021/10/19/yzxiqLbXmPs382V.png)
+![](https://i.loli.net/2021/10/19/tzpJi4BLlFQu7Nb.png)
