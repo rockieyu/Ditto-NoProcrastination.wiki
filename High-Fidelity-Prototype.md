@@ -4,5 +4,6 @@
 ![](https://i.loli.net/2021/10/19/TrkD4X72LfB6yCZ.png)
 ![](https://i.loli.net/2021/10/19/UOh5n9k317N8VSQ.png)
 ![](https://i.loli.net/2021/10/19/3kZBdSwhtVA5rCo.png)![](https://i.loli.net/2021/10/19/zvMCVs7WRnwS2xY.png)
-
+## 输入完学校名称以及学号后，会提示填写课程名字
 ![](https://i.loli.net/2021/10/19/eHpUuQ6ytnwECsr.png)
+![](https://i.loli.net/2021/10/19/6Ml8CHP5coxKDFT.png)
