@@ -16,7 +16,7 @@ Defeng Kong
 Jingxin Liu
 
 > ## Conference poster
-![Conference poster](![NoProcrastination Ditto](https://user-images.githubusercontent.com/90898023/137614423-13c94d76-52af-49de-a285-9d5d3fd37e07.png))
+![NoProcrastination Ditto](https://user-images.githubusercontent.com/90898023/137614423-13c94d76-52af-49de-a285-9d5d3fd37e07.png)
 > ## Brochure
 
 ![image](https://user-images.githubusercontent.com/90897059/137600835-483ab433-8615-4842-8d88-e310d6760551.png)
