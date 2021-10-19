@@ -1,7 +1,7 @@
 > ## Welcome to the Ditto-NoProcrastination wiki!
 
 > ## Conference poster
-![NoProcrastination Ditto](https://user-images.githubusercontent.com/90898023/137614423-13c94d76-52af-49de-a285-9d5d3fd37e07.png)
+![NoProcrastination Ditto](https://user-images.githubusercontent.com/90898023/137934860-0d82f86d-f3d1-4aa7-9e24-f90a5be91276.png)
 > ## Brochure
 
 ![image](https://user-images.githubusercontent.com/90897059/137600835-483ab433-8615-4842-8d88-e310d6760551.png)
