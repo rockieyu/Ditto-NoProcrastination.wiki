@@ -10,7 +10,8 @@
 > ## Related Link: 
 [Mid-prototye, Created with Figma](https://www.figma.com/proto/Iph8fYX678Rmap9Yoj3794/Untitled?page-id=0%3A1&node-id=5%3A364&viewport=241%2C48%2C0.16&scaling=min-zoom&starting-point-node-id=5%3A364&show-proto-sidebar=1)
 
-[Hi-Fi Prototype, Created with Unity]
+[Hi-Fi Prototype, Created with Unity](https://github.com/rockieyu/Ditto-NoProcrastination/tree/main/DECO3500-DemoS)
+Download the package that suits your computer(Win32, Win64, Mac) and run Deco3500.exe file.
 
 [Team Miro Board, include detailed information through design process](https://miro.com/app/board/o9J_lz-e0oY=/?invite_link_id=605951082766) 
 
