@@ -26,4 +26,5 @@
 ![](https://i.loli.net/2021/10/19/cSraRUlDOx4epVq.png)
 ![](https://i.loli.net/2021/10/19/5CyGK63wU1HaV9o.png)
 ![](https://i.loli.net/2021/10/19/yzxiqLbXmPs382V.png)
+可以向对方发送一起学习的地点，如果对方接受，会有一个接受的标志。
 ![](https://i.loli.net/2021/10/19/tzpJi4BLlFQu7Nb.png)
