@@ -1,3 +1,5 @@
+## https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype
+
 ## login page.
 ![](https://i.loli.net/2021/10/19/F5T47xnDQjScvI8.png)
 ### When the user enters the school name, a prompt box will display the matching letters.
