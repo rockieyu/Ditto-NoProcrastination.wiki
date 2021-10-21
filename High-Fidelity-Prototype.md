@@ -1,4 +1,5 @@
-## https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype
+## Medium Fidelity Prototype link: 
+https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype
 
 ## login page.
 ![](https://i.loli.net/2021/10/19/F5T47xnDQjScvI8.png)
