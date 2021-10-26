@@ -1,13 +1,6 @@
 ## Medium Fidelity Prototype link: 
 https://github.com/rockieyu/Ditto-NoProcrastination/wiki/Medium-Fidelity-Prototype
 
-## login page.
-![](https://i.loli.net/2021/10/19/F5T47xnDQjScvI8.png)
-### When the user enters the school name, a prompt box will display the matching letters.
-![](https://i.loli.net/2021/10/19/3kZBdSwhtVA5rCo.png)![](https://i.loli.net/2021/10/19/zvMCVs7WRnwS2xY.png)
-## After entering the school name and student number, you will be prompted to fill in the course name.
-![](https://i.loli.net/2021/10/19/eHpUuQ6ytnwECsr.png)
-![](https://i.loli.net/2021/10/19/6Ml8CHP5coxKDFT.png)
 ## Calendar page.
 ![](https://i.loli.net/2021/10/19/mDKvr69J2aVe4XF.png)
 ### Choose to import curriculum.
